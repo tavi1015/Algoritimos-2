@@ -1,2 +1,2 @@
 # Algoritimos-2
-Listas- Otavio henrique de oliveira salmazi
+Listas- Otavio Henrique de Oliveira Salmazi
